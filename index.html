@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PDF Toolkit</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- jsPDF -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+
+    <!-- PDF.js -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+
+    <!-- JSZip -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1>📄 PDF Toolkit</h1>
+    <p>Convert Images to PDF and PDF to Images</p>
+
+    <!-- Image to PDF -->
+    <div class="card">
+        <h2>Image → PDF</h2>
+
+        <input type="file" id="imageInput" accept="image/*" multiple>
+
+        <button id="imageToPdfBtn">
+            Convert to PDF
+        </button>
+
+        <br><br>
+
+        <a id="pdfDownload" style="display:none;">
+            <button>Download PDF</button>
+        </a>
+    </div>
+
+    <hr>
+
+    <!-- PDF to Image -->
+    <div class="card">
+
+        <h2>PDF → Image</h2>
+
+        <input type="file" id="pdfInput" accept=".pdf">
+
+        <button id="pdfToImageBtn">
+            Convert to Images
+        </button>
+
+        <div id="imagePreview"></div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
